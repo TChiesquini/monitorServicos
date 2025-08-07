@@ -1,0 +1,92 @@
+2025-08-06 13:21:21,846 - INFO - Serving on http://10.18.23.11:5100
+2025-08-06 13:23:15,458 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:23:18,649 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-06 13:23:22,508 - INFO - Serviço 023- Totvs P12 | Producao TI iniciado com sucesso
+2025-08-06 13:23:25,274 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:23:37,875 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:23:38,952 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando
+2025-08-06 13:23:59,784 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:24:00,104 - INFO - Serviço 023- Totvs P12 | Producao TI reiniciado com sucesso
+2025-08-06 13:24:00,400 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-06 13:24:01,358 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-06 13:27:55,217 - INFO - Serving on http://10.18.23.11:5100
+2025-08-06 13:28:29,677 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:28:32,833 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando
+2025-08-06 13:29:40,072 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:29:40,455 - INFO - Serviço 023- Totvs P12 | Producao TI reiniciado com sucesso
+2025-08-06 13:29:40,779 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-06 13:29:41,840 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-06 13:47:39,760 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:47:41,115 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando
+2025-08-06 13:48:04,095 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:48:09,200 - INFO - Serviço 023- Totvs P12 | Producao TI parado com sucesso
+2025-08-06 13:48:11,806 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:48:12,125 - INFO - Serviço 023- Totvs P12 | Producao TI reiniciado com sucesso
+2025-08-06 13:48:12,538 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-06 13:48:13,747 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-06 13:48:33,515 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:48:34,980 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando
+2025-08-06 13:51:34,318 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 13:54:08,104 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 15:49:51,355 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 15:51:11,746 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-06 15:51:12,142 - INFO - Serviço 023- Totvs P12 | Producao TI reiniciado com sucesso
+2025-08-06 15:51:13,058 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-06 15:51:14,479 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-07 09:38:01,702 - WARNING - Falha ao autenticar ou obter nome do AD para CAR-APP-TOTVS01$: NTLM needs domain\username and a password
+2025-08-07 09:38:02,952 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando
+2025-08-07 09:49:18,001 - INFO - Serving on http://10.18.23.11:5100
+2025-08-07 09:49:51,828 - INFO - Serviço 023- Totvs P12 | Producao TI reiniciado com sucesso
+2025-08-07 09:49:52,400 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-07 09:49:54,479 - INFO - Mensagem enviada para Telegram: \u26a0\ufe0f <b>Alerta de Serviço Parado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u274c Parado
+2025-08-07 09:49:54,485 - INFO - Tentando reiniciar serviço parado: 023- Totvs P12 | Producao TI (6150)
+2025-08-07 09:49:54,486 - ERROR - Erro ao reiniciar serviço 023- Totvs P12 | Producao TI: (1052, 'ControlService', 'The requested control is not valid for this service.')
+2025-08-07 09:50:05,765 - INFO - Mensagem enviada para Telegram: \u2705 <b>Serviço Reiniciado</b>
+
+<b>Nome:</b> 023- Totvs P12 | Producao TI (6150)
+<b>Serviço:</b> 023- Totvs P12 | Producao TI
+<b>Status:</b> \u2714\ufe0f Rodando

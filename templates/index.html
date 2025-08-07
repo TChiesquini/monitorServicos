@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitoramento do Servidor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    :root {
+      --bg-dark: #1e1e2f;
+      --card-dark: #2c2c3e;
+      --text-dark: #f4f4f4;
+      --bg-light: #ffffff;
+      --card-light: #f5f5f5;
+      --text-light: #1e1e2f;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    body.light-mode {
+      background-color: var(--bg-light);
+      color: var(--text-light);
+    }
+
+    .dashboard {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .card {
+      background-color: var(--card-dark);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      margin-bottom: 25px;
+      transition: background-color 0.3s ease;
+    }
+    body.light-mode .card {
+      background-color: var(--card-light);
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    .toggle-theme {
+      background-color: #3498db;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      padding: 12px 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #3a3a4f;
+      color: #ffffff;
+    }
+    tr:nth-child(even) {
+      background-color: #2a2a3a;
+    }
+    tr:hover {
+      background-color: #3a3a4f;
+    }
+    body.light-mode th {
+      background-color: #ddd;
+      color: #000;
+    }
+    body.light-mode tr:nth-child(even) {
+      background-color: #f3f3f3;
+    }
+
+    .btn-acao {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 6px;
+      margin-right: 4px;
+      font-weight: 600;
+      cursor: pointer;
+      color: white;
+      transition: background-color 0.3s ease;
+    }
+    .btn-reiniciar {
+      background-color: #2980b9;
+      width: 100px;
+    }
+    .btn-reiniciar:hover {
+      background-color: #1f618d;
+    }
+    .btn-iniciar {
+      background-color: #27ae60;
+      width: 100px;
+    }
+    .btn-iniciar:hover {
+      background-color: #1e8449;
+    }
+    .btn-parar {
+      background-color: #c0392b;
+      width: 100px;
+    }
+    .btn-parar:hover {
+      background-color: #922b21;
+    }
+    .btn-parar-todos {
+      background-color: #c0392b;
+      width: 130px;
+    }    
+    .btn-acao:disabled {
+      background-color: #7f8c8d;
+      cursor: not-allowed;
+    }
+
+    .status-rodando { color: #2ecc71; font-weight: bold; }
+    .status-parado { color: #e74c3c; font-weight: bold; }
+    .status-reiniciando { color: #f39c12; font-weight: bold; }
+    .memoria-alta { color: #e74c3c; font-weight: bold; }
+    .memoria-media { color: #f1c40f; }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-right: 15px;
+    }
+    .legend-color {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+    }
+
+    @media (max-width: 768px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead tr { display: none; }
+      td {
+        padding: 12px;
+        border: none;
+        position: relative;
+      }
+      td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: block;
+        color: #999;
+      }
+    }
+  .js-plotly-plot {
+  width: 100% !important;
+  height: auto !important;
+}
+</style>
+</head>
+<body>
+  <div class="dashboard">
+    <div class="header-bar">
+      <h1>📊 Monitoramento do Servidor</h1>
+      <button class="toggle-theme" onclick="alternarTema()">🌙 Tema</button>
+      <div>👤 Logado como: {{ nome_completo }}</div>
+    </div>
+
+    <div class="card">
+      <h3>⚙️ Configurações</h3>
+      <label>
+        <input type="checkbox" id="autoRestartCheckbox" {% if REINICIAR_AUTOMATICO %}checked{% endif %}>
+        Reinício automático de serviços parados
+      </label>
+    </div>
+
+    <div class="card">
+        <h4 style="margin: 0;">
+          🧠 Consumo de Memória do Servidor
+        </h4>
+        <form action="{{ url_for('gerar_grafico_manual') }}" method="post" style="display: flex; gap: 8px;">
+          <select name="top_n" style="
+              padding: 6px 10px;
+              border-radius: 6px;
+              border: 1px solid #ccc;
+              font-size: 14px;
+          ">
+            {% for n in [3, 5, 7, 10, 15, 20] %}
+              <option value="{{ n }}">{{ n }} serviços</option>
+            {% endfor %}
+          </select>
+
+          <button type="submit" style="
+              background-color: #2c3e50;
+              color: #ecf0f1;
+              padding: 8px 16px;
+              font-size: 14px;
+              font-weight: bold;
+              border: none;
+              border-radius: 6px;
+              cursor: pointer;
+              box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+              transition: background-color 0.3s ease;
+          " onmouseover="this.style.backgroundColor='#34495e'" onmouseout="this.style.backgroundColor='#2c3e50'">
+            📊 Gerar Gráfico de Consumo
+          </button>
+        </form>
+
+      {{ grafico|safe }}
+    </div>
+
+    <div class="card">
+      <h2>📈 Histórico de Status dos Serviços</h2>
+      <div class="status-legend">
+        <div class="legend-item"><div class="legend-color" style="background-color: #2ecc71;"></div>Rodando</div>
+        <div class="legend-item"><div class="legend-color" style="background-color: #e74c3c;"></div>Parado</div>
+        <div class="legend-item"><div class="legend-color" style="background-color: #f39c12;"></div>Reiniciando</div>
+      </div>
+      {{ grafico_status|safe }}
+    </div>
+
+    <div class="card">
+      <h2>🛠️ Serviços TOTVS Monitorados</h2>
+      <button class="btn-acao btn-parar-todos" id="parar-todos">⛔ Parar Todos</button>
+      <p>
+        ✅ <strong>Total de Serviços Monitorados:</strong> {{ total_servicos }}<br>
+        🟢 <strong>Rodando:</strong> {{ total_rodando }}<br>
+        🔴 <strong>Parados:</strong> {{ total_parado }}
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Nome de Exibição</th>
+            <th>Serviço</th>
+            <th>Status</th>
+            <th>Início</th>
+            <th>PID</th>
+            <th>Executável</th>
+            <th>Memória (MB)</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-servicos">
+          {% for svc in servicos_totvs %}
+          <tr>
+            <td data-label="Nome de Exibição">{{ svc.nome_exibicao }}</td>
+            <td data-label="Serviço">{{ svc.nome_servico }}</td>
+            <td data-label="Status" class="status-{{ 'rodando' if svc.status == 'Rodando' else 'parado' if svc.status == 'Parado' else 'reiniciando' }}">{{ svc.status }}</td>
+            <td data-label="Início">{{ svc.inicio }}</td>
+            <td data-label="PID">{{ svc.pid }}</td>
+            <td data-label="Executável">{{ svc.exe }}</td>
+            <td data-label="Memória (MB)" {% if svc.memoria_mb != '-' and svc.memoria_mb > 500 %}class="memoria-alta"{% elif svc.memoria_mb != '-' and svc.memoria_mb > 200 %}class="memoria-media"{% endif %}>{{ "%.2f"|format(svc.memoria_mb) if svc.memoria_mb != '-' else svc.memoria_mb }}</td>
+            <td data-label="Ações">
+              <button class="btn-acao btn-reiniciar" data-service="{{ svc.nome_servico }}" {% if svc.status != 'Rodando' %}disabled{% endif %}>🔄 Reiniciar</button>
+              <button class="btn-acao btn-iniciar" data-service="{{ svc.nome_servico }}" {% if svc.status == 'Rodando' %}disabled{% endif %}>▶️ Iniciar</button>
+              <button class="btn-acao btn-parar" data-service="{{ svc.nome_servico }}" {% if svc.status != 'Rodando' %}disabled{% endif %}>⏹️ Parar</button>
+            </td>
+
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      $('.btn-reiniciar').click(function () {
+        const serviceName = $(this).data('service');
+        const button = $(this);
+        button.prop('disabled', true).text('Reiniciando...');
+
+        $.post('/reiniciar/' + serviceName, function (response) {
+          if (response.success) {
+            alert(response.message);
+            location.reload();
+          } else {
+            alert(response.message);
+            button.prop('disabled', false).text('🔄 Reiniciar');
+          }
+        }).fail(function () {
+          alert('Erro ao reiniciar serviço');
+          button.prop('disabled', false).text('🔄 Reiniciar');
+        });
+      });
+
+      $('.btn-iniciar').click(function () {
+        const serviceName = $(this).data('service');
+        const button = $(this);
+        button.prop('disabled', true).text('Iniciando...');
+
+        $.post('/iniciar/' + serviceName, function (response) {
+          alert(response.message);
+          location.reload();
+        }).fail(function () {
+          alert('Erro ao iniciar serviço');
+          button.prop('disabled', false).text('▶️ Iniciar');
+        });
+      });
+
+      $('.btn-parar').click(function () {
+        const serviceName = $(this).data('service');
+        const button = $(this);
+        button.prop('disabled', true).text('Parando...');
+
+        $.post('/parar/' + serviceName, function (response) {
+          alert(response.message);
+          location.reload();
+        }).fail(function () {
+          alert('Erro ao parar serviço');
+          button.prop('disabled', false).text('⏹️ Parar');
+        });
+      });
+
+      $('#parar-todos').click(function () {
+        if (!confirm('Tem certeza que deseja parar todos os serviços?')) return;
+        $(this).prop('disabled', true).text('Parando todos...');
+
+        $.post('/parar_todos', function (response) {
+          alert(response.message);
+          location.reload();
+        }).fail(function () {
+          alert('Erro ao parar todos os serviços');
+          $('#parar-todos').prop('disabled', false).text('⛔ Parar Todos');
+        });
+      });
+
+      $('#autoRestartCheckbox').change(function () {
+        $.post('/configurar_auto_restart', {
+          ativo: $(this).is(':checked')
+        }, function (response) {
+          if (!response.success) {
+            alert('Erro ao atualizar configuração');
+          }
+        });
+      });
+
+      function atualizarTabela() {
+        $.getJSON('/api/servicos', function (servicos) {
+          let tbody = '';
+          servicos.forEach(svc => {
+            const statusClass = svc.status === 'Rodando' ? 'rodando' : svc.status === 'Parado' ? 'parado' : 'reiniciando';
+            const memoriaClass = svc.memoria_mb !== '-' && svc.memoria_mb > 500 ? 'memoria-alta' : svc.memoria_mb > 200 ? 'memoria-media' : '';
+            tbody += `
+              <tr>
+                <td data-label="Nome de Exibição">${svc.nome_exibicao}</td>
+                <td data-label="Serviço">${svc.nome_servico}</td>
+                <td data-label="Status" class="status-${statusClass}">${svc.status}</td>
+                <td data-label="Início">${svc.inicio}</td>
+                <td data-label="PID">${svc.pid}</td>
+                <td data-label="Executável">${svc.exe}</td>
+                <td data-label="Memória (MB)" class="${memoriaClass}">${svc.memoria_mb !== '-' ? svc.memoria_mb.toFixed(2) : '-'}</td>
+                <td data-label="Ações">
+                  <button class="btn-reiniciar" data-service="${svc.nome_servico}" ${svc.status !== 'Rodando' ? 'disabled' : ''}>🔄 Reiniciar</button>
+                  <button class="btn-iniciar" data-service="${svc.nome_servico}" ${svc.status === 'Rodando' ? 'disabled' : ''}>▶️ Iniciar</button>
+                  <button class="btn-parar" data-service="${svc.nome_servico}" ${svc.status !== 'Rodando' ? 'disabled' : ''}>⏹️ Parar</button>
+                </td>
+              </tr>
+            `;
+          });
+          $('#tabela-servicos').html(tbody);
+        });
+      }
+
+      setInterval(atualizarTabela, 30000);     
+    });
+      
+    function alternarTema() {
+      const body = document.body;
+      body.classList.toggle('light-mode');
+      localStorage.setItem('theme', body.classList.contains('light-mode') ? 'light' : 'dark');
+    }
+
+    window.onload = function () {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light') document.body.classList.add('light-mode');
+    }     
+  </script>
+</body>
+</html>

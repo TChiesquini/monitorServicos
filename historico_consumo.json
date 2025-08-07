@@ -1,0 +1,1364 @@
+{
+  "002-Totvs P12 | DBAccess x64": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 865.71
+    },
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 865.48
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 863.56
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 863.66
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 860.48
+    },
+    {
+      "timestamp": "2025-08-06 13:19:59",
+      "memoria_mb": 861.63
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 861.63
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 861.67
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 859.8
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 859.81
+    }
+  ],
+  "003- Totvs P12 | Producao Master": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:59",
+      "memoria_mb": 988.08
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 987.91
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 987.91
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 987.91
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 987.91
+    }
+  ],
+  "020-TotvsP12|ProducaoTSS2410": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 497.59
+    },
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 489.57
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 474.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 471.54
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 452.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:59",
+      "memoria_mb": 458.86
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 462.45
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 461.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 463.31
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 461.8
+    }
+  ],
+  "022- Totvs P12 | Producao Totvs Colaboracao": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 806.64
+    },
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 809.88
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 777.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 783.43
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 752.3
+    },
+    {
+      "timestamp": "2025-08-06 13:19:59",
+      "memoria_mb": 770.4
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 775.28
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 777.3
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 751.62
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 761.76
+    }
+  ],
+  "023- Totvs P12 | Producao TI": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 236.77
+    },
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 236.77
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 236.79
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 236.82
+    }
+  ],
+  "025- Totvs P12 | Producao Portais Web": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 420.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 424.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 422.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 424.49
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 416.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:59",
+      "memoria_mb": 416.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 416.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 416.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 416.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 416.25
+    }
+  ],
+  "026- Totvs P12 | Producao Portal Fornecedor": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 520.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 520.02
+    }
+  ],
+  "027- Totvs P12 | Producao Portal RH": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 968.87
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 968.87
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 917.63
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 917.64
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 823.69
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 823.38
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 820.44
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 820.44
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 820.1
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 820.1
+    }
+  ],
+  "028- Totvs P12 | Producao Mobile NG": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 541.95
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 541.95
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 541.95
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 541.95
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 538.04
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 546.4
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 544.57
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 544.57
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 545.46
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 545.46
+    }
+  ],
+  "030- Totvs P12 | Producao | WS REST": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 434.49
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 434.49
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 436.44
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 449.73
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 441.99
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 434.68
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 436.41
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 426.82
+    },
+    {
+      "timestamp": "2025-08-06 13:20:24",
+      "memoria_mb": 435.28
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 435.28
+    }
+  ],
+  "031- Totvs P12 | Producao TAF FUTURO": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 535.82
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 535.82
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 548.8
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 548.8
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 543.98
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 543.98
+    },
+    {
+      "timestamp": "2025-08-06 13:20:11",
+      "memoria_mb": 543.98
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 543.96
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 544.57
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 544.57
+    }
+  ],
+  "033- Totvs P12 | Producao Portal Barras": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 592.56
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 592.56
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 605.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 605.08
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 587.52
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 650.89
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 678.27
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 678.29
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 676.75
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 676.75
+    }
+  ],
+  "601- Totvs P12 | Broker Slave 01": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 2311.37
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 2311.37
+    },
+    {
+      "timestamp": "2025-08-06 13:19:43",
+      "memoria_mb": 2316.62
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 2316.71
+    },
+    {
+      "timestamp": "2025-08-06 13:19:56",
+      "memoria_mb": 2316.72
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 2316.72
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 2322.33
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 2322.33
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 2322.38
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 2322.38
+    }
+  ],
+  "602- Totvs P12 | Broker Slave 02": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1569.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1569.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1569.88
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 1569.88
+    }
+  ],
+  "603- Totvs P12 | Broker Slave 03": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 1918.8
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1918.8
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1918.83
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1918.84
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1919.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1919.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1919.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1919.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1919.05
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 1919.05
+    }
+  ],
+  "604- Totvs P12 | Broker Slave 04": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 2267.12
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 2244.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 2244.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 2244.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 2244.05
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 2244.05
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 2244.06
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 2244.06
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 2244.06
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 2238.02
+    }
+  ],
+  "605- Totvs P12 | Broker Slave 05": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 1550.93
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1559.65
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1409.21
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1409.21
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1410.13
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1410.13
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1410.13
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1410.13
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1415.08
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 1422.14
+    }
+  ],
+  "606- Totvs P12 | Broker Slave 06": [
+    {
+      "timestamp": "2025-08-06 13:19:30",
+      "memoria_mb": 1476.97
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1476.98
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1493.07
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1493.05
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1544.91
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1544.91
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1560.66
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1560.66
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1571.96
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 1571.96
+    }
+  ],
+  "607- Totvs P12 | Broker Slave 07": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 1717.2
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1717.2
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1717.19
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1717.19
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1707.7
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1707.7
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1706.55
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1706.55
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1706.54
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 1706.54
+    }
+  ],
+  "608- Totvs P12 | Broker Slave 08": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 1855.77
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1855.77
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1855.77
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1855.79
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1856.16
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1856.16
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1856.31
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1856.31
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1859.47
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 1859.47
+    }
+  ],
+  "609- Totvs P12 | Broker Slave 09": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1585.25
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1585.26
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 1585.26
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1585.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 1585.14
+    }
+  ],
+  "610- Totvs P12 | Broker Slave 10": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 237.59
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 237.59
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 237.59
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 237.61
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 237.62
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 237.62
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 237.68
+    },
+    {
+      "timestamp": "2025-08-06 13:20:13",
+      "memoria_mb": 237.68
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 237.64
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 237.64
+    }
+  ],
+  "611- Totvs P12 | Broker Slave 11": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 1666.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 1666.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1666.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 1666.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1666.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:00",
+      "memoria_mb": 1666.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1667.16
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 1667.16
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1667.17
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 1667.53
+    }
+  ],
+  "613- Totvs P12 | Broker Slave 13": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 2041.01
+    },
+    {
+      "timestamp": "2025-08-06 13:19:32",
+      "memoria_mb": 2041.01
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 2041.31
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 2041.31
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 2015.23
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 2010.56
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 2010.56
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 2010.56
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1901.55
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 1901.04
+    }
+  ],
+  "698-TOTVS_BROKER_WEBAPP": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 68.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 68.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 68.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 68.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 68.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 68.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 68.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 68.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 68.77
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 68.77
+    }
+  ],
+  "700-TOTVS_BROKER_WEBMONITOR": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 59.74
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 59.76
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 59.76
+    }
+  ],
+  "959- Totvs P12 | Producao BALANCAS": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 237.0
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 236.99
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 237.0
+    }
+  ],
+  "960- Totvs P12 | Producao FATURAMENTO": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 2012.63
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 2012.63
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 2012.63
+    },
+    {
+      "timestamp": "2025-08-06 13:19:45",
+      "memoria_mb": 2012.63
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 2013.59
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 2013.59
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 2013.59
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 2013.59
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 2012.65
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 2012.65
+    }
+  ],
+  "961- Totvs P12 | rest SGL": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 435.11
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 435.11
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 436.62
+    },
+    {
+      "timestamp": "2025-08-06 13:19:46",
+      "memoria_mb": 416.71
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 422.05
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 422.05
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 424.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 424.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 424.75
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 431.32
+    }
+  ],
+  "962- Totvs P12 | job SGL": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 255.82
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 255.82
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:19:46",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 255.81
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 255.81
+    }
+  ],
+  "965- Totvs P12 | BRM": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:19:46",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 1621.86
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 1621.86
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 1621.85
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 1621.85
+    }
+  ],
+  "FiscalClientServiceNeoGrid": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:19:46",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:25",
+      "memoria_mb": 19.14
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 19.14
+    }
+  ],
+  "licenseVirtual3631": [
+    {
+      "timestamp": "2025-08-06 13:19:31",
+      "memoria_mb": 337.36
+    },
+    {
+      "timestamp": "2025-08-06 13:19:33",
+      "memoria_mb": 337.36
+    },
+    {
+      "timestamp": "2025-08-06 13:19:44",
+      "memoria_mb": 336.54
+    },
+    {
+      "timestamp": "2025-08-06 13:19:46",
+      "memoria_mb": 336.54
+    },
+    {
+      "timestamp": "2025-08-06 13:19:57",
+      "memoria_mb": 335.65
+    },
+    {
+      "timestamp": "2025-08-06 13:20:01",
+      "memoria_mb": 335.65
+    },
+    {
+      "timestamp": "2025-08-06 13:20:12",
+      "memoria_mb": 326.95
+    },
+    {
+      "timestamp": "2025-08-06 13:20:14",
+      "memoria_mb": 327.07
+    },
+    {
+      "timestamp": "2025-08-06 13:20:26",
+      "memoria_mb": 330.02
+    },
+    {
+      "timestamp": "2025-08-06 13:20:27",
+      "memoria_mb": 330.02
+    }
+  ]
+}

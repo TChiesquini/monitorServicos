@@ -1,0 +1,8 @@
+{
+  "reiniciar_automatico": true,
+  "agendado": {
+    "servico": "003- Totvs P12 | Producao Master (6100)",
+    "hora": 7,
+    "minuto": 0
+  }
+}

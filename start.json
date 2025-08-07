@@ -1,0 +1,11 @@
+{
+  "apps": [{
+    "name": "monitor-totvs",
+    "script": "app.py",
+    "interpreter": "python",
+    "args": [],
+    "env": {
+      "PYTHONPATH": "."
+    }
+  }]
+}
